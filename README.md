@@ -8,7 +8,13 @@ This project provides liveness detection and face matching capabilities for iden
 
 ## Installation
 
-1. Install the required dependencies:
+1. Star and Fork the repository
+2. Clone repository:
+  ```
+  git clone https://github.com/<your-username>/xplor-liveness-detect.git
+  cd xplor-liveness-detect
+  ```
+4. Install the required dependencies:
 ```bash
 pip install -r requirements.txt
 ```
