@@ -5,7 +5,8 @@ opencv-contrib-python
 numpy
 websockets
 python-multipart
-face_recognition
+face-recognition
 uvicorn[standard]
 mediapipe
 pytesseract
+
