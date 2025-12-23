@@ -8,5 +8,5 @@ python-multipart
 face-recognition
 uvicorn[standard]
 mediapipe
-
 pytesseract
+
